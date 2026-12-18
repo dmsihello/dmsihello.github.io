@@ -261,3 +261,33 @@ body.lb-open{overflow:hidden}
   opacity: .9;
 }
 .footer-dm-logo:hover img, .footer-dm-logo:focus-visible img { opacity: 1; }
+
+/* ---- Inline photos (scattered through the pages) ---- */
+.photo{margin:28px 0}
+.photo img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:var(--vellum)}
+.photo figcaption{font-size:.88rem;color:var(--muted);margin-top:8px;line-height:1.4}
+.photo.wide{margin:36px 0}
+.photo.wide img{max-height:520px;object-fit:cover;object-position:center 40%}
+.photo.narrow{max-width:440px;margin-left:auto;margin-right:auto}
+.photo.right{float:right;width:min(38%,340px);margin:6px 0 16px 28px}
+.photo.left{float:left;width:min(38%,340px);margin:6px 28px 16px 0}
+.photo-pair{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin:32px 0;align-items:start;clear:both}
+.photo-pair .photo{margin:0}
+.session-card{display:flow-root}
+.session-card .photo.wide{clear:both;margin:24px 0 0}
+.tabpanel{display:flow-root}
+@media (max-width:760px){.photo.right,.photo.left{float:none;width:100%;margin:20px 0}.photo-pair{grid-template-columns:1fr;gap:26px}}
+
+.photo.left img,.photo.right img{max-height:320px;object-fit:cover;object-position:center 30%}
+
+/* ---- Application QR codes and co-directors photo ---- */
+.apply-qr{display:flex;gap:16px;align-items:center;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.apply-qr img{width:120px;height:120px;flex:none;background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px}
+.apply-qr p{margin:0;font-size:.88rem;color:var(--muted);overflow-wrap:anywhere}
+.people-photo{margin:22px 0 0;max-width:340px}
+.people-photo img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+.people-photo figcaption{font-size:.88rem;color:var(--muted);margin-top:8px}
+
+.lt-session{font-size:1rem;margin:18px 0 8px;color:var(--ink)}
+.btn-logo{display:inline-flex;align-items:center;gap:10px}
+.btn-logo img{width:30px;height:30px;border-radius:50%;background:#fff;object-fit:cover;flex:none}
