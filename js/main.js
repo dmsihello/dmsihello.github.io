@@ -20,7 +20,7 @@
         '<li><a href="index.html" data-p="home">Home</a></li>' +
 
         '<li class="has-dd' + (page === 'locations' ? ' current' : '') + '">' +
-          '<button class="dd-btn" aria-expanded="false" aria-haspopup="true">Upcoming 2027 Sessions ' + chev + '</button>' +
+          '<button class="dd-btn" aria-expanded="false" aria-haspopup="true">2027 Sessions &amp; Registration ' + chev + '</button>' +
           '<ul class="dd-menu">' +
             '<li><a href="locations.html#us"><img src="assets/kalamazoo-logo.png" alt="" onerror="' + hide + '"><div><strong>DMSI US 2027</strong><span>Kalamazoo, Michigan &middot; 12 May 2027</span></div></a></li>' +
             '<li><a href="locations.html#uk"><img src="assets/leeds-logo.png" alt="" onerror="' + hide + '"><div><strong>DMSI UK 2027</strong><span>Leeds, England &middot; 9 July 2027</span></div></a></li>' +
@@ -36,7 +36,6 @@
         '</li>' +
 
         '<li><a href="testimonials.html" data-p="testimonials">Testimonials</a></li>' +
-        '<li><a href="register.html" data-p="register">Information &amp; Registration</a></li>' +
       '</ul></nav>' +
     '</div></header>';
 
@@ -52,11 +51,10 @@
           '<p>Gentle, project-oriented, community-minded workshops in digital scholarly methods for medievalists, held alongside major medieval studies conferences in the US and UK.</p>' +
         '</div>' +
         '<div><h4>Explore</h4><ul>' +
-          '<li><a href="locations.html#us">DMSI US 2027, Kalamazoo</a></li>' +
-          '<li><a href="locations.html#uk">DMSI UK 2027, Leeds</a></li>' +
+          '<li><a href="locations.html#us">DMSI US 2027: workshops &amp; registration</a></li>' +
+          '<li><a href="locations.html#uk">DMSI UK 2027: workshops &amp; registration</a></li>' +
           '<li><a href="past-sessions.html">Past events: year by year</a></li>' +
           '<li><a href="lightning-talks.html">Lightning talks</a></li>' +
-          '<li><a href="register.html">Registration and applications</a></li>' +
         '</ul></div>' +
         '<div><h4>Contact</h4><ul>' +
           '<li><a href="mailto:dmsi.hello@gmail.com">dmsi.hello@gmail.com</a></li>' +

@@ -8,7 +8,7 @@ A static site (no build step) for the Digital Medieval Studies Institute.
 3. Your site appears at `https://<username>.github.io/<repository>/`.
 
 ## The file to edit most: `js/config.js`
-**Google Form for applications.** Paste your form link into `applyForms` (`us`, `uk`, or `general` for one shared form). Every Apply button on the site (Upcoming 2027 page, Registration page, Lightning Talks page) switches on automatically. While a link is empty, buttons read "Applications opening soon" and the Registration page shows a "not yet open" notice.
+**Google Form for applications.** Paste your form link into `applyForms` (`us`, `uk`, or `general` for one shared form). Every Apply button on the site (2027 Sessions & Registration page, Lightning Talks page) switches on automatically. While a link is empty, buttons read "Applications opening soon" and the page shows a "not yet open" notice.
 
 **Photo galleries.** Save photos in the matching folder, then add one line per photo in `config.js`:
 - `assets/gallery/year-by-year/2026/`, `2025/`, `2024/`, `earlier/` for the Year by Year page (one gallery per year)
@@ -22,10 +22,10 @@ Save logo files in `assets/` using these exact names:
 
 ## Edit content
 - Home text and philosophy: `index.html`
-- Upcoming 2027 sessions (dates, workshops once announced, programme): `locations.html`
+- 2027 sessions, workshops, programme, fees, deadlines, registration and application details (one tabbed page for US and UK): `locations.html`
 - Past events, year by year: `past-sessions.html` (fill in the "to add" items; when a new year ends, copy a year block to the top)
 - Lightning Talks page text: `lightning-talks.html`
 - Testimonials: `testimonials.html`; photos in `assets/testimonials/`
-- Registration details (fees, deadlines once known): `register.html`
+- `register.html` is only a redirect to `locations.html`, kept so old links still work
 - Menu and footer: `js/main.js` (edit once, applies to every page)
 - Colours and fonts: top of `css/style.css`
