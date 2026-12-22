@@ -62,7 +62,7 @@
           '<li>In partnership with Digital Medievalist<a class="footer-dm-logo" href="https://digitalmedievalist.org/" target="_blank" rel="noopener"><img src="assets/cropped-dmlogo-new.png" alt="Digital Medievalist" width="215" height="61"></a></li>' +
         '</ul></div>' +
       '</div>' +
-      '<p class="fine">&copy; <span id="yr"></span> Digital Medieval Studies Institute.</p>' +
+      '<p class="fine">&copy; <span id="yr"></span> Digital Medieval Studies Institute. &middot; <a href="#" class="cookie-link" onclick="return window.dmsiCookieSettings ? dmsiCookieSettings() : false">Cookie settings</a></p>' +
     '</div></footer>';
 
   var h = document.getElementById('site-header');
